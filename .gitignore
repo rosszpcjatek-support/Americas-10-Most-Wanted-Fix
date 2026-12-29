@@ -1,0 +1,9 @@
+# Never commit files of the game
+A10MW.exe
+Config.exe
+*.EFS
+*.mdf
+*.mds
+*.iso
+*.zip
+_win11fix/
